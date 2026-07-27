@@ -12,7 +12,7 @@ function Process() {
     <section className="process">
 
       <div className="process-title">
-        <h2>How EcoCarbon+ Works</h2>
+        <h2>How BananaFloc+ Works</h2>
 
         <p>
           EcoCarbon+ transforms agricultural waste into a sustainable
@@ -41,7 +41,7 @@ function Process() {
 
         <div className="step">
           <FaBottleWater className="step-icon" />
-          <h3>EcoCarbon+</h3>
+          <h3>BananaFloc+</h3>
           <p>A ready-to-use liquid carbon source for biofloc systems.</p>
         </div>
 

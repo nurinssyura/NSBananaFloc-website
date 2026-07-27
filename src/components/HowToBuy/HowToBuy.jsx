@@ -10,7 +10,7 @@ function HowToBuy() {
         <h2>How to Buy BananaFloc+</h2>
 
         <p>
-          Getting started with EcoCarbon+ is simple. Follow these four easy
+          Getting started with BananaFloc+ is simple. Follow these four easy
           steps and our team will help you choose the right solution for your
           aquaculture farm.
         </p>
@@ -22,7 +22,7 @@ function HowToBuy() {
           <div className="step-number">1</div>
           <h3>Contact Us</h3>
           <p>
-            Reach us via WhatsApp, phone or email to enquire about EcoCarbon+.
+            Reach us via WhatsApp, phone or email to enquire about BananaFloc+.
           </p>
         </div>
 
@@ -38,7 +38,7 @@ function HowToBuy() {
           <div className="step-number">3</div>
           <h3>Receive Recommendation</h3>
           <p>
-            Our team will recommend the correct EcoCarbon+ dosage and usage
+            Our team will recommend the correct BananaFloc+ dosage and usage
             schedule.
           </p>
         </div>
