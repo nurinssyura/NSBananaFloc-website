@@ -1,0 +1,66 @@
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:80px;
+
+    background:#ffffff;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 60px;
+    box-sizing:border-box;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+    z-index:1000;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+.brand-text h2{
+    margin:0;
+    font-size:18px;
+    color:#4E342E;
+}
+
+.brand-text span{
+    color:#2E7D32;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+    margin:0;
+    padding:0;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+.buy-btn{
+    background:#2E7D32;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    padding:12px 24px;
+    cursor:pointer;
+}

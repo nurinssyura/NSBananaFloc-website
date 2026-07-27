@@ -1,0 +1,267 @@
+.water-quality{
+    padding:100px 80px;
+    background:#F8FBFF;
+    text-align:center;
+}
+
+.water-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    display:grid;
+
+    gap:18px;
+}
+
+.water-card input{
+
+    padding:16px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+.water-card button{
+
+    padding:16px;
+
+    background:#2E7D32;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-size:18px;
+}
+
+.result-card{
+
+    max-width:700px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.result-card h1{
+
+    font-size:70px;
+
+    color:#2E7D32;
+}
+
+.result-card ul{
+
+    margin-top:20px;
+
+    text-align:left;
+
+    line-height:2;
+}
+
+/* ===== Input Cards ===== */
+
+.input-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin:50px 0;
+
+}
+
+.input-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    border:2px solid transparent;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.input-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#22C55E;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.input-icon{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+.input-card h3{
+
+    margin-bottom:20px;
+
+}
+
+.number-control{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.number-control button{
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#22C55E;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.number-control button:hover{
+
+    transform:scale(1.08);
+
+}
+
+.number-control input{
+
+    width:90px;
+
+    text-align:center;
+
+    border:none;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    background:#F3F4F6;
+
+    border-radius:10px;
+
+    padding:10px;
+
+}
+
+.unit{
+
+    display:block;
+
+    margin-top:15px;
+
+    color:#666;
+
+}
+
+.ideal{
+
+    margin-top:10px;
+
+    color:#16A34A;
+
+    font-size:14px;
+
+}
+
+.analyse-btn {
+    display: block;
+    margin: 40px auto;
+    padding: 18px 45px;
+    background: #16A34A;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(22,163,74,.35);
+    transition: all 0.3s ease;
+}
+
+.analyse-btn:hover {
+    background: #15803D;
+    transform: translateY(-3px);
+}
+
+.gauge{
+    position:relative;
+    width:220px;
+    height:220px;
+    margin:20px auto;
+}
+
+.gauge svg{
+    transform:rotate(0deg);
+}
+
+.gauge-text{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.gauge-text h1{
+    margin:0;
+    font-size:48px;
+    color:#16A34A;
+}
+
+.gauge-text p{
+    margin-top:8px;
+    color:#6B7280;
+    font-weight:600;
+}
